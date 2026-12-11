@@ -1,6 +1,11 @@
 import os
 
-ENTRY = "In 2027 AI agents will not replace Bitcoin holders; they will become its most patient customers, settling tiny jobs in sats while humans argue about the price."
+PARTS = [
+    "In 2027 AI agents will not replace Bitcoin holders; ",
+    "they will become its most patient customers, settling ",
+    "tiny jobs in sats while humans argue about the price.",
+]
+ENTRY = "".join(PARTS)
 
 
 def emit_entry():
